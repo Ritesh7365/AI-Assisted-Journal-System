@@ -1,0 +1,5 @@
+node_modules/
+.env
+journal.db
+dist/
+.DS_Store
